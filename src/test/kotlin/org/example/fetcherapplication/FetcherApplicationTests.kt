@@ -1,0 +1,13 @@
+package org.example.fetcherapplication
+
+import org.junit.jupiter.api.Test
+import org.springframework.boot.test.context.SpringBootTest
+
+@SpringBootTest
+class FetcherApplicationTests {
+
+    @Test
+    fun contextLoads() {
+    }
+
+}
